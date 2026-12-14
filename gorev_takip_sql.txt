@@ -1,0 +1,42 @@
+DROP DATABASE IF EXISTS gorev_takip_db;
+CREATE DATABASE gorev_takip_db CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+USE gorev_takip_db;
+
+CREATE TABLE kullanici (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    kullanici_adi VARCHAR(50) NOT NULL,
+    xp DOUBLE DEFAULT 0,
+    seviye INT DEFAULT 1,
+    odak_kristali DOUBLE DEFAULT 120,
+    seri_gun INT DEFAULT 0,
+    seri_dondurma INT DEFAULT 1,
+    son_seri_tarihi DATE NULL,
+    aktif_unvan VARCHAR(50) DEFAULT 'Yeni Başlayan',
+    iki_kat_xp_bitis DATETIME NULL,
+    iki_kat_kristal_bitis DATETIME NULL
+);
+
+CREATE TABLE gorevler (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    baslik VARCHAR(150) NOT NULL,
+    sure_dakika INT NOT NULL
+);
+
+CREATE TABLE gunluk_odak (
+    tarih DATE PRIMARY KEY,
+    toplam_dakika DOUBLE DEFAULT 0,
+    seri_kazanildi TINYINT(1) DEFAULT 0
+);
+
+CREATE TABLE sahip_olunanlar (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    tur VARCHAR(20) NOT NULL,
+    deger VARCHAR(50) NOT NULL,
+    UNIQUE KEY uq_tur_deger (tur, deger)
+);
+
+INSERT INTO kullanici (id, kullanici_adi, xp, seviye, odak_kristali, seri_gun, seri_dondurma, aktif_unvan)
+VALUES (1, 'Oyuncu1', 0, 1, 0, 0, 1, 'Yeni Başlayan');
+
+INSERT INTO sahip_olunanlar (tur, deger) VALUES
+('UNVAN', 'Yeni Başlayan');
