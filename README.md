@@ -1,4 +1,4 @@
-# Görev Takip
+# Görev Takip Uygulaması
 
 Kullanıcıların belirledikleri sürelerde odaklanarak görev tamamlamasını sağlayan; karşılığında **XP**, **seviye**, **günlük seri** ve **odak kristali** kazandıran oyunlaştırılmış masaüstü görev takip uygulamasıdır. Java Swing arayüzü ve MySQL veritabanı kullanılarak geliştirilmiştir.
 
