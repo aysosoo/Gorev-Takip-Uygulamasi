@@ -17,7 +17,7 @@ Kendi belirlediğiniz sürelerde odaklanarak görev tamamlamaya dayalı masaüst
 - `VeritabaniBaglanti.java`: `gorev_takip_db` MySQL veritabanına JDBC bağlantısını sağlar.
 - `Gorev.java`: Görev bilgilerini (`id`, `baslik`, `toplamSaniye`) tutan model sınıfıdır.
 - `Kullanici.java`: Kullanıcının verilerini (`ad`, `xp`, `seviye`, `kristal`, `seri`, `dondurma`, `unvan`, `ikiKatXp`, `ikiKatKristal`) tutan model sınıfıdır.
-- - `gorev_takip_db.sql`: Uygulamanın çalışması için gereken `gorev_takip_db` veritabanını ve tablolarını oluşturan SQL dosyasıdır.
+- `gorev_takip_db`: Uygulamanın çalışması için gereken `gorev_takip_db` veritabanını ve tablolarını oluşturan SQL dosyasıdır.
 
 ## Kurulum ve Çalıştırma
 
